@@ -9,10 +9,9 @@ val Ololoshechkin = developer {
         role = technical_lead
         team = AI Agents Platform
     }
-    tech("AI", "Kotlin", "Koog", "Ktor", "Algorithms", "C++", "Backend", "Docker", "Postgres", "AWS", "IntelliJ Platform")
+    tech("AI", "Koog", "AI Agents", "Kotlin", "Java", "Spring", "Python", "Ktor", "Algorithms", "C++", "Backend", "Docker", "Postgres", "AWS", "IntelliJ Platform", "Compilers")
     links {
         telegram = "@Ololoshechkin"
-        instagram = "@vadimbrilyantov"
     }
 }
 ```
